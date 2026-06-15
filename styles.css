@@ -14,7 +14,7 @@ img{
 
 body{
     background-color: #1a1a2e;
-    color: #eaeaea
+    color: #eaeaea;
 }
 
 button{
@@ -48,4 +48,13 @@ button:hover{
     gap: 70px;
     font-weight: bold;
     font-size: 1.3rem;
+}
+
+#results-msg, #winner-msg{
+    text-align: center;
+}
+
+#reset-game-btn {
+  display: none;
+  margin: 20px auto;
 }
